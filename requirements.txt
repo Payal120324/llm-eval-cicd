@@ -1,0 +1,6 @@
+groq
+sentence-transformers
+scikit-learn
+python-dotenv
+streamlit
+numpy

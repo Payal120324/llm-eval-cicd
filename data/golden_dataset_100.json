@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "category": "Python",
+    "difficulty": "easy",
+    "question": "What is a list in Python?",
+    "expected_answer": "A list is an ordered and mutable collection used to store multiple items in Python."
+  },
+  {
+    "id": 2,
+    "category": "Python",
+    "difficulty": "easy",
+    "question": "What is a tuple?",
+    "expected_answer": "A tuple is an ordered and immutable collection of items in Python."
+  },
+  {
+    "id": 3,
+    "category": "Python",
+    "difficulty": "easy",
+    "question": "What is a dictionary?",
+    "expected_answer": "A dictionary stores data as key-value pairs."
+  },
+  {
+    "id": 4,
+    "category": "Python",
+    "difficulty": "easy",
+    "question": "What is a set in Python?",
+    "expected_answer": "A set is an unordered collection of unique elements."
+  },
+  {
+    "id": 5,
+    "category": "Python",
+    "difficulty": "easy",
+    "question": "What is a variable?",
+    "expected_answer": "A variable is a name that refers to a value stored in memory."
+  },
+  {
+    "id": 6,
+    "category": "Python",
+    "difficulty": "easy",
+    "question": "What is a function?",
+    "expected_answer": "A function is a reusable block of code that performs a specific task."
+  },
+  {
+    "id": 7,
+    "category": "Python",
+    "difficulty": "easy",
+    "question": "What does len() do?",
+    "expected_answer": "The len() function returns the number of items in an object."
+  },
+  {
+    "id": 8,
+    "category": "Python",
+    "difficulty": "easy",
+    "question": "What is indentation in Python?",
+    "expected_answer": "Indentation defines code blocks and program structure."
+  },
+  {
+    "id": 9,
+    "category": "Python",
+    "difficulty": "easy",
+    "question": "What is a string?",
+    "expected_answer": "A string is a sequence of characters enclosed in quotes."
+  },
+  {
+    "id": 10,
+    "category": "Python",
+    "difficulty": "easy",
+    "question": "What is a loop?",
+    "expected_answer": "A loop repeatedly executes a block of code."
+  },
+  {
+    "id": 11,
+    "category": "Python",
+    "difficulty": "medium",
+    "question": "Difference between list and tuple?",
+    "expected_answer": "Lists are mutable while tuples are immutable."
+  },
+  {
+    "id": 12,
+    "category": "Python",
+    "difficulty": "medium",
+    "question": "What is list comprehension?",
+    "expected_answer": "List comprehension provides a concise way to create lists."
+  },
+  {
+    "id": 13,
+    "category": "Python",
+    "difficulty": "medium",
+    "question": "What is exception handling?",
+    "expected_answer": "Exception handling manages runtime errors using try and except blocks."
+  },
+  {
+    "id": 14,
+    "category": "Python",
+    "difficulty": "medium",
+    "question": "What is inheritance?",
+    "expected_answer": "Inheritance allows a class to acquire properties and methods of another class."
+  },
+  {
+    "id": 15,
+    "category": "Python",
+    "difficulty": "medium",
+    "question": "What is polymorphism?",
+    "expected_answer": "Polymorphism allows the same interface to be used for different object types."
+  },
+  {
+    "id": 16,
+    "category": "Python",
+    "difficulty": "medium",
+    "question": "What is encapsulation?",
+    "expected_answer": "Encapsulation bundles data and methods within a class."
+  },
+  {
+    "id": 17,
+    "category": "Python",
+    "difficulty": "medium",
+    "question": "What is a lambda function?",
+    "expected_answer": "A lambda function is a small anonymous function defined with the lambda keyword."
+  },
+  {
+    "id": 18,
+    "category": "Python",
+    "difficulty": "medium",
+    "question": "What is a module?",
+    "expected_answer": "A module is a file containing Python code that can be imported."
+  },
+  {
+    "id": 19,
+    "category": "Python",
+    "difficulty": "medium",
+    "question": "What is recursion?",
+    "expected_answer": "Recursion occurs when a function calls itself."
+  },
+  {
+    "id": 20,
+    "category": "Python",
+    "difficulty": "medium",
+    "question": "What is the purpose of __init__?",
+    "expected_answer": "The __init__ method initializes object attributes when an object is created."
+  },
+  {
+    "id": 21,
+    "category": "Python",
+    "difficulty": "hard",
+    "question": "What is a generator?",
+    "expected_answer": "A generator produces values lazily using the yield keyword."
+  },
+  {
+    "id": 22,
+    "category": "Python",
+    "difficulty": "hard",
+    "question": "What is a decorator?",
+    "expected_answer": "A decorator modifies or extends the behavior of a function without changing its code."
+  },
+  {
+    "id": 23,
+    "category": "Python",
+    "difficulty": "hard",
+    "question": "What is the difference between deep copy and shallow copy?",
+    "expected_answer": "A shallow copy copies references while a deep copy recursively copies nested objects."
+  },
+  {
+    "id": 24,
+    "category": "Python",
+    "difficulty": "hard",
+    "question": "How does Python manage memory?",
+    "expected_answer": "Python uses reference counting and garbage collection to manage memory."
+  },
+  {
+    "id": 25,
+    "category": "Python",
+    "difficulty": "hard",
+    "question": "Why are generators memory efficient?",
+    "expected_answer": "Generators produce values on demand instead of storing all values in memory."
+  },
+  {
+    "id": 26,
+    "category": "Statistics",
+    "difficulty": "easy",
+    "question": "What is mean?",
+    "expected_answer": "The mean is the arithmetic average of a set of values."
+  },
+  {
+    "id": 27,
+    "category": "Statistics",
+    "difficulty": "easy",
+    "question": "What is median?",
+    "expected_answer": "The median is the middle value in an ordered dataset."
+  },
+  {
+    "id": 28,
+    "category": "Statistics",
+    "difficulty": "easy",
+    "question": "What is mode?",
+    "expected_answer": "The mode is the most frequently occurring value in a dataset."
+  },
+  {
+    "id": 29,
+    "category": "Statistics",
+    "difficulty": "easy",
+    "question": "What is range?",
+    "expected_answer": "Range is the difference between the maximum and minimum values."
+  },
+  {
+    "id": 30,
+    "category": "Statistics",
+    "difficulty": "easy",
+    "question": "What is probability?",
+    "expected_answer": "Probability measures the likelihood of an event occurring."
+  },
+  {
+    "id": 31,
+    "category": "Statistics",
+    "difficulty": "easy",
+    "question": "What is a population?",
+    "expected_answer": "A population is the complete set of items being studied."
+  },
+  {
+    "id": 32,
+    "category": "Statistics",
+    "difficulty": "easy",
+    "question": "What is a sample?",
+    "expected_answer": "A sample is a subset of a population."
+  },
+  {
+    "id": 33,
+    "category": "Statistics",
+    "difficulty": "easy",
+    "question": "What is variance?",
+    "expected_answer": "Variance measures how far data points spread from the mean."
+  },
+  {
+    "id": 34,
+    "category": "Statistics",
+    "difficulty": "easy",
+    "question": "What is standard deviation?",
+    "expected_answer": "Standard deviation measures the average spread of data around the mean."
+  },
+  {
+    "id": 35,
+    "category": "Statistics",
+    "difficulty": "easy",
+    "question": "What is a histogram?",
+    "expected_answer": "A histogram is a graph showing the distribution of numerical data."
+  },
+  {
+    "id": 36,
+    "category": "Statistics",
+    "difficulty": "medium",
+    "question": "Difference between population and sample?",
+    "expected_answer": "A population contains all observations while a sample contains only a subset."
+  },
+  {
+    "id": 37,
+    "category": "Statistics",
+    "difficulty": "medium",
+    "question": "What is correlation?",
+    "expected_answer": "Correlation measures the strength and direction of a relationship between variables."
+  },
+  {
+    "id": 38,
+    "category": "Statistics",
+    "difficulty": "medium",
+    "question": "What is skewness?",
+    "expected_answer": "Skewness measures the asymmetry of a distribution."
+  },
+  {
+    "id": 39,
+    "category": "Statistics",
+    "difficulty": "medium",
+    "question": "What is a normal distribution?",
+    "expected_answer": "A normal distribution is a symmetric bell-shaped probability distribution."
+  },
+  {
+    "id": 40,
+    "category": "Statistics",
+    "difficulty": "medium",
+    "question": "What is a confidence interval?",
+    "expected_answer": "A confidence interval estimates a range likely to contain a population parameter."
+  },
+  {
+    "id": 41,
+    "category": "Statistics",
+    "difficulty": "medium",
+    "question": "What is hypothesis testing?",
+    "expected_answer": "Hypothesis testing evaluates evidence against a claim about a population."
+  },
+  {
+    "id": 42,
+    "category": "Statistics",
+    "difficulty": "medium",
+    "question": "What is a p-value?",
+    "expected_answer": "A p-value measures the evidence against the null hypothesis."
+  },
+  {
+    "id": 43,
+    "category": "Statistics",
+    "difficulty": "medium",
+    "question": "What is sampling bias?",
+    "expected_answer": "Sampling bias occurs when a sample does not represent the population fairly."
+  },
+  {
+    "id": 44,
+    "category": "Statistics",
+    "difficulty": "medium",
+    "question": "What is covariance?",
+    "expected_answer": "Covariance indicates how two variables change together."
+  },
+  {
+    "id": 45,
+    "category": "Statistics",
+    "difficulty": "medium",
+    "question": "What is an outlier?",
+    "expected_answer": "An outlier is a value that differs significantly from other observations."
+  },
+  {
+    "id": 46,
+    "category": "Statistics",
+    "difficulty": "hard",
+    "question": "Why is standard deviation important?",
+    "expected_answer": "It helps quantify variability and assess data consistency."
+  },
+  {
+    "id": 47,
+    "category": "Statistics",
+    "difficulty": "hard",
+    "question": "What is the central limit theorem?",
+    "expected_answer": "It states that sample means tend toward a normal distribution as sample size increases."
+  },
+  {
+    "id": 48,
+    "category": "Statistics",
+    "difficulty": "hard",
+    "question": "Why can correlation be misleading?",
+    "expected_answer": "Correlation does not imply causation and may be influenced by hidden variables."
+  },
+  {
+    "id": 49,
+    "category": "Statistics",
+    "difficulty": "hard",
+    "question": "What is Type I error?",
+    "expected_answer": "A Type I error occurs when a true null hypothesis is incorrectly rejected."
+  },
+  {
+    "id": 50,
+    "category": "Statistics",
+    "difficulty": "hard",
+    "question": "What is Type II error?",
+    "expected_answer": "A Type II error occurs when a false null hypothesis is not rejected."
+  },
+  {
+    "id": 51,
+    "category": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is machine learning?",
+    "expected_answer": "Machine learning is a field of AI that enables systems to learn from data."
+  },
+  {
+    "id": 52,
+    "category": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is supervised learning?",
+    "expected_answer": "Supervised learning uses labeled data to train models."
+  },
+  {
+    "id": 53,
+    "category": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is unsupervised learning?",
+    "expected_answer": "Unsupervised learning finds patterns in unlabeled data."
+  },
+  {
+    "id": 54,
+    "category": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is a feature?",
+    "expected_answer": "A feature is an input variable used by a machine learning model."
+  },
+  {
+    "id": 55,
+    "category": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is a label?",
+    "expected_answer": "A label is the target output a model learns to predict."
+  },
+  {
+    "id": 56,
+    "category": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is training data?",
+    "expected_answer": "Training data is used to teach a model patterns and relationships."
+  },
+  {
+    "id": 57,
+    "category": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is testing data?",
+    "expected_answer": "Testing data evaluates model performance on unseen examples."
+  },
+  {
+    "id": 58,
+    "category": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is overfitting?",
+    "expected_answer": "Overfitting occurs when a model learns training data too closely and fails to generalize."
+  },
+  {
+    "id": 59,
+    "category": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is underfitting?",
+    "expected_answer": "Underfitting occurs when a model fails to learn important patterns in data."
+  },
+  {
+    "id": 60,
+    "category": "Machine Learning",
+    "difficulty": "easy",
+    "question": "What is classification?",
+    "expected_answer": "Classification predicts discrete categories or classes."
+  },
+  {
+    "id": 61,
+    "category": "Machine Learning",
+    "difficulty": "medium",
+    "question": "What is regression?",
+    "expected_answer": "Regression predicts continuous numerical values."
+  },
+  {
+    "id": 62,
+    "category": "Machine Learning",
+    "difficulty": "medium",
+    "question": "What is cross-validation?",
+    "expected_answer": "Cross-validation evaluates model performance using multiple train-test splits."
+  },
+  {
+    "id": 63,
+    "category": "Machine Learning",
+    "difficulty": "medium",
+    "question": "What is a decision tree?",
+    "expected_answer": "A decision tree makes predictions using a tree-like structure of decisions."
+  },
+  {
+    "id": 64,
+    "category": "Machine Learning",
+    "difficulty": "medium",
+    "question": "What is random forest?",
+    "expected_answer": "Random forest combines multiple decision trees to improve accuracy."
+  },
+  {
+    "id": 65,
+    "category": "Machine Learning",
+    "difficulty": "medium",
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent optimizes model parameters by minimizing a loss function."
+  },
+  {
+    "id": 66,
+    "category": "Machine Learning",
+    "difficulty": "medium",
+    "question": "What is a confusion matrix?",
+    "expected_answer": "A confusion matrix summarizes classification performance."
+  },
+  {
+    "id": 67,
+    "category": "Machine Learning",
+    "difficulty": "medium",
+    "question": "What is precision?",
+    "expected_answer": "Precision measures the proportion of predicted positives that are correct."
+  },
+  {
+    "id": 68,
+    "category": "Machine Learning",
+    "difficulty": "medium",
+    "question": "What is recall?",
+    "expected_answer": "Recall measures the proportion of actual positives correctly identified."
+  },
+  {
+    "id": 69,
+    "category": "Machine Learning",
+    "difficulty": "medium",
+    "question": "What is F1-score?",
+    "expected_answer": "F1-score is the harmonic mean of precision and recall."
+  },
+  {
+    "id": 70,
+    "category": "Machine Learning",
+    "difficulty": "medium",
+    "question": "What is feature engineering?",
+    "expected_answer": "Feature engineering creates or transforms features to improve model performance."
+  },
+  {
+    "id": 71,
+    "category": "Machine Learning",
+    "difficulty": "hard",
+    "question": "Why does overfitting reduce generalization?",
+    "expected_answer": "The model learns noise specific to training data instead of general patterns."
+  },
+  {
+    "id": 72,
+    "category": "Machine Learning",
+    "difficulty": "hard",
+    "question": "What is the bias-variance tradeoff?",
+    "expected_answer": "It describes the balance between model simplicity and model flexibility."
+  },
+  {
+    "id": 73,
+    "category": "Machine Learning",
+    "difficulty": "hard",
+    "question": "Why is cross-validation useful?",
+    "expected_answer": "It provides a more reliable estimate of model performance."
+  },
+  {
+    "id": 74,
+    "category": "Machine Learning",
+    "difficulty": "hard",
+    "question": "What is regularization?",
+    "expected_answer": "Regularization reduces model complexity to prevent overfitting."
+  },
+  {
+    "id": 75,
+    "category": "Machine Learning",
+    "difficulty": "hard",
+    "question": "Why is feature scaling important?",
+    "expected_answer": "Feature scaling helps optimization algorithms converge more effectively."
+  },
+  {
+    "id": 76,
+    "category": "SQL",
+    "difficulty": "easy",
+    "question": "What is SQL?",
+    "expected_answer": "SQL is a language used to manage and query relational databases."
+  },
+  {
+    "id": 77,
+    "category": "SQL",
+    "difficulty": "easy",
+    "question": "What is a table?",
+    "expected_answer": "A table stores data in rows and columns."
+  },
+  {
+    "id": 78,
+    "category": "SQL",
+    "difficulty": "easy",
+    "question": "What is a primary key?",
+    "expected_answer": "A primary key uniquely identifies each row in a table."
+  },
+  {
+    "id": 79,
+    "category": "SQL",
+    "difficulty": "easy",
+    "question": "What is a foreign key?",
+    "expected_answer": "A foreign key links records between tables."
+  },
+  {
+    "id": 80,
+    "category": "SQL",
+    "difficulty": "easy",
+    "question": "What does SELECT do?",
+    "expected_answer": "SELECT retrieves data from a database."
+  },
+  {
+    "id": 81,
+    "category": "SQL",
+    "difficulty": "easy",
+    "question": "What does WHERE do?",
+    "expected_answer": "WHERE filters rows based on specified conditions."
+  },
+  {
+    "id": 82,
+    "category": "SQL",
+    "difficulty": "medium",
+    "question": "What is ORDER BY?",
+    "expected_answer": "ORDER BY sorts query results."
+  },
+  {
+    "id": 83,
+    "category": "SQL",
+    "difficulty": "medium",
+    "question": "What is GROUP BY?",
+    "expected_answer": "GROUP BY groups rows that share common values."
+  },
+  {
+    "id": 84,
+    "category": "SQL",
+    "difficulty": "medium",
+    "question": "What is INNER JOIN?",
+    "expected_answer": "INNER JOIN returns matching rows from related tables."
+  },
+  {
+    "id": 85,
+    "category": "SQL",
+    "difficulty": "medium",
+    "question": "What is LEFT JOIN?",
+    "expected_answer": "LEFT JOIN returns all rows from the left table and matching rows from the right table."
+  },
+  {
+    "id": 86,
+    "category": "SQL",
+    "difficulty": "medium",
+    "question": "Difference between WHERE and HAVING?",
+    "expected_answer": "WHERE filters rows before grouping while HAVING filters groups after aggregation."
+  },
+  {
+    "id": 87,
+    "category": "SQL",
+    "difficulty": "hard",
+    "question": "What is normalization?",
+    "expected_answer": "Normalization organizes data to reduce redundancy and improve integrity."
+  },
+  {
+    "id": 88,
+    "category": "SQL",
+    "difficulty": "hard",
+    "question": "What is an index?",
+    "expected_answer": "An index improves query performance by speeding up data retrieval."
+  },
+  {
+    "id": 89,
+    "category": "SQL",
+    "difficulty": "hard",
+    "question": "What is a subquery?",
+    "expected_answer": "A subquery is a query nested inside another query."
+  },
+  {
+    "id": 90,
+    "category": "SQL",
+    "difficulty": "hard",
+    "question": "Why are primary keys important?",
+    "expected_answer": "Primary keys ensure each record is unique and identifiable."
+  },
+  {
+    "id": 91,
+    "category": "Edge Cases",
+    "difficulty": "medium",
+    "question": "Explain overfitting in one sentence.",
+    "expected_answer": "Overfitting occurs when a model memorizes training data and performs poorly on new data."
+  },
+  {
+    "id": 92,
+    "category": "Edge Cases",
+    "difficulty": "medium",
+    "question": "Explain overfitting to a child.",
+    "expected_answer": "Overfitting is like memorizing answers for one test but not understanding the subject."
+  },
+  {
+    "id": 93,
+    "category": "Edge Cases",
+    "difficulty": "easy",
+    "question": "Give a very short definition of SQL.",
+    "expected_answer": "SQL is a database query language."
+  },
+  {
+    "id": 94,
+    "category": "Edge Cases",
+    "difficulty": "easy",
+    "question": "What does ML stand for?",
+    "expected_answer": "ML stands for Machine Learning."
+  },
+  {
+    "id": 95,
+    "category": "Edge Cases",
+    "difficulty": "easy",
+    "question": "Give an example of a Python list.",
+    "expected_answer": "An example of a Python list is [1, 2, 3]."
+  },
+  {
+    "id": 96,
+    "category": "Edge Cases",
+    "difficulty": "medium",
+    "question": "Explain variance without formulas.",
+    "expected_answer": "Variance describes how spread out data values are."
+  },
+  {
+    "id": 97,
+    "category": "Edge Cases",
+    "difficulty": "medium",
+    "question": "Difference between AI and ML in one sentence.",
+    "expected_answer": "AI is the broader field, while ML is a method that enables systems to learn from data."
+  },
+  {
+    "id": 98,
+    "category": "Edge Cases",
+    "difficulty": "easy",
+    "question": "Why is data important in machine learning?",
+    "expected_answer": "Data provides the examples a model uses to learn patterns."
+  },
+  {
+    "id": 99,
+    "category": "Edge Cases",
+    "difficulty": "hard",
+    "question": "Can correlation prove causation?",
+    "expected_answer": "No, correlation alone cannot prove causation."
+  },
+  {
+    "id": 100,
+    "category": "Edge Cases",
+    "difficulty": "hard",
+    "question": "Why should missing values be handled carefully?",
+    "expected_answer": "Missing values can reduce data quality and negatively affect model performance."
+  }
+]
